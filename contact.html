@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyDream Airport - Контакты</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Анимированный фон -->
+        <div class="background-animation">
+            <div class="cloud cloud1"></div>
+            <div class="cloud cloud2"></div>
+            <div class="cloud cloud3"></div>
+        </div>
+        
+        <!-- Навигация -->
+        <nav class="main-nav">
+            <div class="nav-logo">
+                <i class="fas fa-plane-departure"></i>
+                <span class="logo-text">SkyDream</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="flights.html"><i class="fas fa-plane"></i> Рейсы</a></li>
+                <li><a href="services.html"><i class="fas fa-concierge-bell"></i> Услуги</a></li>
+                <li class="active"><a href="contact.html"><i class="fas fa-phone-alt"></i> Контакты</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+        
+        <!-- Главный контент -->
+        <main class="main-content">
+            <div class="contact-header">
+                <h1 class="page-title">Свяжитесь с нами</h1>
+                <p class="page-subtitle">Мы всегда рады помочь и ответить на ваши вопросы</p>
+            </div>
+            
+            <div class="contact-content">
+                <!-- Контактная информация -->
+                <div class="contact-info">
+                    <h2><i class="fas fa-info-circle"></i> Контактная информация</h2>
+                    
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <h3>Телефоны</h3>
+                            <p>Справочная служба: <strong>+7 (495) 123-45-67</strong></p>
+                            <p>Бронь билетов: <strong>+7 (495) 123-45-68</strong></p>
+                            <p>Потерянный багаж: <strong>+7 (495) 123-45-69</strong></p>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h3>Электронная почта</h3>
+                            <p>Общие вопросы: <strong>info@skydream.ru</strong></p>
+                            <p>Пресса: <strong>press@skydream.ru</strong></p>
+                            <p>Партнерство: <strong>partner@skydream.ru</strong></p>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <h3>Адрес</h3>
+                            <p><strong>Аэропорт SkyDream</strong></p>
+                            <p>Московская область, г. Химки, ул. Аэропортовая, д. 1</p>
+                            <p>Индекс: 141426</p>
+                        </div>
+                    </div>
+                    
+                    <div class="work-hours">
+                        <h3><i class="fas fa-clock"></i> Режим работы</h3>
+                        <p>Аэропорт работает <strong>круглосуточно</strong> без выходных.</p>
+                        <p>Справочная служба: 24/7</p>
+                        <p>Служба бронирования: с 8:00 до 22:00</p>
+                    </div>
+                </div>
+                
+                <!-- Форма обратной связи -->
+                <div class="contact-form-section">
+                    <h2><i class="fas fa-comment-dots"></i> Форма обратной связи</h2>
+                    
+                    <div class="contact-form-container">
+                        <form id="feedback-form">
+                            <div class="form-group">
+                                <label for="name"><i class="fas fa-user"></i> Ваше имя</label>
+                                <input type="text" id="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email"><i class="fas fa-envelope"></i> Электронная почта</label>
+                                <input type="email" id="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone"><i class="fas fa-phone"></i> Телефон</label>
+                                <input type="tel" id="phone">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="topic"><i class="fas fa-tag"></i> Тема обращения</label>
+                                <select id="topic" required>
+                                    <option value="">Выберите тему</option>
+                                    <option value="flight">Вопрос о рейсе</option>
+                                    <option value="service">Вопрос об услугах</option>
+                                    <option value="feedback">Отзыв и предложения</option>
+                                    <option value="complaint">Жалоба</option>
+                                    <option value="other">Другое</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message"><i class="fas fa-edit"></i> Сообщение</label>
+                                <textarea id="message" rows="5" required></textarea>
+                            </div>
+                            
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="consent" required>
+                                <label for="consent">Я согласен на обработку персональных данных</label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i> Отправить сообщение
+                            </button>
+                        </form>
+                        
+                        <div class="form-result" id="form-result">
+                            <!-- Результат отправки формы -->
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Интерактивная карта -->
+                <div class="interactive-map-section">
+                    <h2><i class="fas fa-map"></i> Как добраться</h2>
+                    
+                    <div class="map-container">
+                        <div class="transport-options">
+                            <div class="transport-card" data-transport="train">
+                                <div class="transport-icon">
+                                    <i class="fas fa-train"></i>
+                                </div>
+                                <h4>Аэроэкспресс</h4>
+                                <p>От Белорусского вокзала</p>
+                                <p class="transport-time">30 мин</p>
+                            </div>
+                            
+                            <div class="transport-card" data-transport="bus">
+                                <div class="transport-icon">
+                                    <i class="fas fa-bus"></i>
+                                </div>
+                                <h4>Автобус</h4>
+                                <p>№ 851 от м. Речной вокзал</p>
+                                <p class="transport-time">45 мин</p>
+                            </div>
+                            
+                            <div class="transport-card" data-transport="car">
+                                <div class="transport-icon">
+                                    <i class="fas fa-car"></i>
+                                </div>
+                                <h4>Автомобиль</h4>
+                                <p>По Ленинградскому шоссе</p>
+                                <p class="transport-time">20-40 мин</p>
+                            </div>
+                            
+                            <div class="transport-card" data-transport="taxi">
+                                <div class="transport-icon">
+                                    <i class="fas fa-taxi"></i>
+                                </div>
+                                <h4>Такси</h4>
+                                <p>Заказ через приложение</p>
+                                <p class="transport-time">25-50 мин</p>
+                            </div>
+                        </div>
+                        
+                        <div class="map-visualization">
+                            <div class="map-image">
+                                <div class="airport-location"></div>
+                                <div class="route route-train"></div>
+                                <div class="route route-bus"></div>
+                                <div class="route route-car"></div>
+                                <div class="city-center"></div>
+                                <div class="subway-station"></div>
+                                <div class="train-station"></div>
+                            </div>
+                            
+                            <div class="map-legend">
+                                <div class="legend-item">
+                                    <div class="legend-color" style="background-color: #00d9ff;"></div>
+                                    <span>Аэроэкспресс</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-color" style="background-color: #00ff95;"></div>
+                                    <span>Автобус</span>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-color" style="background-color: #ff6464;"></div>
+                                    <span>Автомобиль</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Часто задаваемые вопросы -->
+                <div class="faq-section">
+                    <h2><i class="fas fa-question-circle"></i> Часто задаваемые вопросы</h2>
+                    
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Как добраться до аэропорта на общественном транспорте?</h3>
+                                <span class="faq-toggle">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>До аэропорта SkyDream можно добраться на аэроэкспрессе от Белорусского вокзала (в пути 30 минут) или на автобусе №851 от станции метро "Речной вокзал" (в пути 45 минут).</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Есть ли в аэропорту камеры хранения?</h3>
+                                <span class="faq-toggle">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Да, в каждом терминале есть камеры хранения. Они работают круглосуточно. Стоимость хранения: 300 ₽ за первые 24 часа, 150 ₽ за каждые последующие сутки.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Можно ли взять с собой в самолет электросамокат?</h3>
+                                <span class="faq-toggle">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Электросамокаты можно перевозить только в багажном отделении при условии, что аккумулятор извлечен и упакован в специальную пожаробезопасную упаковку. Свяжитесь с авиакомпанией для уточнения деталей.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <h3>Что делать, если я потерял вещь в аэропорту?</h3>
+                                <span class="faq-toggle">+</span>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Обратитесь в бюро находок в терминале A (1 этаж, рядом со стойкой информации) или позвоните по телефону +7 (495) 123-45-69. Рекомендуем также заполнить форму на нашем сайте.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Футер -->
+        <footer class="main-footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-plane-departure"></i> SkyDream Airport</h4>
+                    <p>Самый технологичный аэропорт в стране. Мы делаем ваши путешествия удобными и незабываемыми.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@skydream.ru</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Социальные сети</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 SkyDream Airport. Все права защищены.</p>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Скрипты -->
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>

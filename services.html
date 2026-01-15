@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyDream Airport - Услуги</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="services.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Анимированный фон -->
+        <div class="background-animation">
+            <div class="cloud cloud1"></div>
+            <div class="cloud cloud2"></div>
+            <div class="cloud cloud3"></div>
+        </div>
+        
+        <!-- Навигация -->
+        <nav class="main-nav">
+            <div class="nav-logo">
+                <i class="fas fa-plane-departure"></i>
+                <span class="logo-text">SkyDream</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="flights.html"><i class="fas fa-plane"></i> Рейсы</a></li>
+                <li class="active"><a href="services.html"><i class="fas fa-concierge-bell"></i> Услуги</a></li>
+                <li><a href="contact.html"><i class="fas fa-phone-alt"></i> Контакты</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+        
+        <!-- Главный контент -->
+        <main class="main-content">
+            <div class="services-header">
+                <h1 class="page-title">Услуги аэропорта</h1>
+                <p class="page-subtitle">Инновационные сервисы для вашего комфорта</p>
+                
+                <div class="services-search">
+                    <input type="text" id="search-services" placeholder="Поиск услуг...">
+                    <button class="btn btn-primary"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+            
+            <!-- Основные услуги -->
+            <div class="main-services">
+                <h2><i class="fas fa-star"></i> Основные услуги</h2>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>Робот-помощник</h3>
+                        <p>Роботы проведут вас к нужному выходу, ответят на вопросы и помогут с багажом.</p>
+                        <div class="service-price">Бесплатно</div>
+                        <button class="btn-service" data-service="robot">Подробнее</button>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-vr-cardboard"></i>
+                        </div>
+                        <h3>VR-зона ожидания</h3>
+                        <p>Виртуальная реальность для развлечения во время ожидания рейса.</p>
+                        <div class="service-price">от 500 ₽/час</div>
+                        <button class="btn-service" data-service="vr">Подробнее</button>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-bed"></i>
+                        </div>
+                        <h3>Капсулы для сна</h3>
+                        <p>Удобные капсулы для отдыха между перелетами с контролем шума и света.</p>
+                        <div class="service-price">от 1200 ₽/час</div>
+                        <button class="btn-service" data-service="sleep">Подробнее</button>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-luggage-cart"></i>
+                        </div>
+                        <h3>Умный багаж</h3>
+                        <p>Отслеживание багажа в реальном времени через мобильное приложение.</p>
+                        <div class="service-price">300 ₽</div>
+                        <button class="btn-service" data-service="luggage">Подробнее</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Дополнительные услуги -->
+            <div class="extra-services">
+                <h2><i class="fas fa-plus-circle"></i> Дополнительные услуги</h2>
+                
+                <div class="services-accordion">
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <h3><i class="fas fa-wifi"></i> Премиум Wi-Fi</h3>
+                            <span class="accordion-toggle">+</span>
+                        </div>
+                        <div class="accordion-content">
+                            <p>Высокоскоростной интернет без ограничений. Идеально для стриминга, видеозвонков и работы.</p>
+                            <div class="accordion-details">
+                                <p><strong>Стоимость:</strong> 250 ₽ на 3 часа</p>
+                                <p><strong>Скорость:</strong> до 100 Мбит/с</p>
+                                <button class="btn btn-primary">Подключить</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <h3><i class="fas fa-charging-station"></i> Зарядные станции</h3>
+                            <span class="accordion-toggle">+</span>
+                        </div>
+                        <div class="accordion-content">
+                            <p>Быстрая зарядка для всех типов устройств. Беспроводные и проводные решения.</p>
+                            <div class="accordion-details">
+                                <p><strong>Стоимость:</strong> 100 ₽/час</p>
+                                <p><strong>Типы разъемов:</strong> USB-C, Lightning, Micro-USB, Wireless</p>
+                                <button class="btn btn-primary">Найти станцию</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <h3><i class="fas fa-child"></i> Детская комната</h3>
+                            <span class="accordion-toggle">+</span>
+                        </div>
+                        <div class="accordion-content">
+                            <p>Игровая зона с аниматорами, безопасное пространство для детей от 3 до 10 лет.</p>
+                            <div class="accordion-details">
+                                <p><strong>Стоимость:</strong> Бесплатно до 2 часов</p>
+                                <p><strong>Возраст:</strong> 3-10 лет</p>
+                                <button class="btn btn-primary">Забронировать</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <h3><i class="fas fa-paw"></i> Зона для питомцев</h3>
+                            <span class="accordion-toggle">+</span>
+                        </div>
+                        <div class="accordion-content">
+                            <p>Специальная зона для выгула и ухода за домашними животными.</p>
+                            <div class="accordion-details">
+                                <p><strong>Стоимость:</strong> Бесплатно</p>
+                                <p><strong>Услуги:</strong> Выгул, кормление, ветеринарная помощь</p>
+                                <button class="btn btn-primary">Посмотреть карту</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Интерактивный помощник -->
+            <div class="interactive-assistant">
+                <h2><i class="fas fa-headset"></i> Виртуальный помощник</h2>
+                
+                <div class="assistant-container">
+                    <div class="assistant-avatar">
+                        <div class="avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="assistant-name">SkyBot</div>
+                    </div>
+                    
+                    <div class="assistant-chat">
+                        <div class="chat-messages" id="chat-messages">
+                            <div class="message bot">
+                                <div class="message-content">
+                                    Привет! Я SkyBot, виртуальный помощник аэропорта SkyDream. Чем могу помочь?
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="quick-questions">
+                            <button class="quick-btn" data-question="Где находится регистрация?">Регистрация</button>
+                            <button class="quick-btn" data-question="Как дойти до выхода A12?">Найти выход</button>
+                            <button class="quick-btn" data-question="Где поесть в аэропорту?">Рестораны</button>
+                            <button class="quick-btn" data-question="Где купить сувениры?">Магазины</button>
+                        </div>
+                        
+                        <div class="chat-input">
+                            <input type="text" id="user-input" placeholder="Задайте вопрос...">
+                            <button class="btn btn-primary" id="send-message"><i class="fas fa-paper-plane"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Футер -->
+        <footer class="main-footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-plane-departure"></i> SkyDream Airport</h4>
+                    <p>Самый технологичный аэропорт в стране. Мы делаем ваши путешествия удобными и незабываемыми.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@skydream.ru</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Социальные сети</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 SkyDream Airport. Все права защищены.</p>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Модальное окно -->
+    <div class="modal" id="service-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Робот-помощник</h3>
+                <span class="modal-close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div id="modal-details">
+                    <!-- Детали услуги загружаются динамически -->
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="book-service">Забронировать</button>
+                <button class="btn btn-secondary" id="close-modal">Закрыть</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Скрипты -->
+    <script src="script.js"></script>
+    <script src="services.js"></script>
+</body>
+</html>

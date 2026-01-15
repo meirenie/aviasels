@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyDream Airport - Рейсы</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="flights.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Анимированный фон -->
+        <div class="background-animation">
+            <div class="cloud cloud1"></div>
+            <div class="cloud cloud2"></div>
+            <div class="cloud cloud3"></div>
+        </div>
+        
+        <!-- Навигация -->
+        <nav class="main-nav">
+            <div class="nav-logo">
+                <i class="fas fa-plane-departure"></i>
+                <span class="logo-text">SkyDream</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                <li class="active"><a href="flights.html"><i class="fas fa-plane"></i> Рейсы</a></li>
+                <li><a href="services.html"><i class="fas fa-concierge-bell"></i> Услуги</a></li>
+                <li><a href="contact.html"><i class="fas fa-phone-alt"></i> Контакты</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+        
+        <!-- Главный контент -->
+        <main class="main-content">
+            <div class="flights-header">
+                <h1 class="page-title">Расписание рейсов</h1>
+                <p class="page-subtitle">Реальные и виртуальные рейсы аэропорта SkyDream</p>
+                
+                <div class="flight-filters">
+                    <div class="filter-group">
+                        <label for="flight-type"><i class="fas fa-filter"></i> Тип рейса:</label>
+                        <select id="flight-type">
+                            <option value="all">Все рейсы</option>
+                            <option value="arrival">Прилёт</option>
+                            <option value="departure">Вылет</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="flight-status"><i class="fas fa-info-circle"></i> Статус:</label>
+                        <select id="flight-status">
+                            <option value="all">Все статусы</option>
+                            <option value="ontime">По расписанию</option>
+                            <option value="delayed">Задержан</option>
+                            <option value="boarding">Посадка</option>
+                        </select>
+                    </div>
+                    
+                    <button class="btn btn-primary" id="search-flights">
+                        <i class="fas fa-search"></i> Поиск рейсов
+                    </button>
+                    
+                    <button class="btn btn-secondary" id="random-flight">
+                        <i class="fas fa-random"></i> Случайный рейс
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Таблица рейсов -->
+            <div class="flights-table-container">
+                <div class="table-header">
+                    <h2><i class="fas fa-table"></i> Активные рейсы</h2>
+                    <div class="last-updated">
+                        Обновлено: <span id="update-time">12:45:23</span>
+                        <button id="refresh-flights"><i class="fas fa-sync-alt"></i></button>
+                    </div>
+                </div>
+                
+                <div class="flights-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Рейс</th>
+                                <th>Направление</th>
+                                <th>Время</th>
+                                <th>Статус</th>
+                                <th>Гейт</th>
+                                <th>Терминал</th>
+                                <th>Действия</th>
+                            </tr>
+                        </thead>
+                        <tbody id="flights-body">
+                            <!-- Рейсы будут загружены через JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- Интерактивная панель -->
+            <div class="interactive-flight-panel">
+                <h2><i class="fas fa-gamepad"></i> Интерактивная панель</h2>
+                
+                <div class="panel-content">
+                    <div class="flight-simulator">
+                        <h3>Симулятор рейса</h3>
+                        <div class="simulator-controls">
+                            <div class="simulator-display">
+                                <div class="flight-info">
+                                    <p class="sim-flight-code">SD 2023</p>
+                                    <p class="sim-destination">SkyDream Airport → Виртуальный полёт</p>
+                                </div>
+                                <div class="flight-data">
+                                    <div class="data-item">
+                                        <span class="data-label">Высота:</span>
+                                        <span class="data-value" id="altitude">10,000 м</span>
+                                    </div>
+                                    <div class="data-item">
+                                        <span class="data-label">Скорость:</span>
+                                        <span class="data-value" id="speed">850 км/ч</span>
+                                    </div>
+                                    <div class="data-item">
+                                        <span class="data-label">Дистанция:</span>
+                                        <span class="data-value" id="distance">1,245 км</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="simulator-buttons">
+                                <button class="sim-btn" id="takeoff"><i class="fas fa-plane-departure"></i> Взлет</button>
+                                <button class="sim-btn" id="land"><i class="fas fa-plane-arrival"></i> Посадка</button>
+                                <button class="sim-btn" id="turbulence"><i class="fas fa-wind"></i> Турбулентность</button>
+                                <button class="sim-btn" id="reset-sim"><i class="fas fa-redo"></i> Сброс</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flight-tracker">
+                        <h3>Трекинг рейсов</h3>
+                        <div class="tracker-map">
+                            <div class="map-container">
+                                <div class="world-map">
+                                    <div class="city" style="top: 30%; left: 45%;" data-city="Москва">✈️</div>
+                                    <div class="city" style="top: 40%; left: 20%;" data-city="Нью-Йорк">✈️</div>
+                                    <div class="city" style="top: 35%; left: 50%;" data-city="Лондон">✈️</div>
+                                    <div class="city" style="top: 55%; left: 70%;" data-city="Токио">✈️</div>
+                                    <div class="city" style="top: 60%; left: 55%;" data-city="Дубай">✈️</div>
+                                    <div class="city" style="top: 65%; left: 75%;" data-city="Сингапур">✈️</div>
+                                    <div class="plane-marker" id="plane-marker"></div>
+                                </div>
+                            </div>
+                            <div class="tracker-info">
+                                <p>Отслеживание рейса: <strong id="tracked-flight">SD 2023</strong></p>
+                                <p>Текущее положение: <strong id="current-location">Над Атлантикой</strong></p>
+                                <p>Следующая точка: <strong id="next-point">Лондон (LHR)</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Футер -->
+        <footer class="main-footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-plane-departure"></i> SkyDream Airport</h4>
+                    <p>Самый технологичный аэропорт в стране. Мы делаем ваши путешествия удобными и незабываемыми.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@skydream.ru</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Социальные сети</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 SkyDream Airport. Все права защищены.</p>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Скрипты -->
+    <script src="script.js"></script>
+    <script src="flights.js"></script>
+</body>
+</html>

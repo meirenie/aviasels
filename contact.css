@@ -1,0 +1,504 @@
+/* Стили для страницы контактов */
+.main-content {
+    padding-top: 40px;
+}
+
+.contact-header {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 40px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+}
+
+.page-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    color: #00ff95;
+}
+
+.page-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.contact-content {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* Контактная информация */
+.contact-info, .contact-form-section, .interactive-map-section, .faq-section {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 25px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contact-info h2, .contact-form-section h2, .interactive-map-section h2, .faq-section h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: #00ff95;
+}
+
+.contact-info h2 i, .contact-form-section h2 i, .interactive-map-section h2 i, .faq-section h2 i {
+    margin-right: 10px;
+}
+
+.info-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.info-card {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    padding: 25px;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    border-color: #00d9ff;
+    box-shadow: 0 5px 15px rgba(0, 217, 255, 0.2);
+}
+
+.info-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, #00d9ff, #00ff95);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    color: #0a2463;
+}
+
+.info-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #00d9ff;
+}
+
+.info-card p {
+    margin-bottom: 10px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.info-card strong {
+    color: #00ff95;
+}
+
+.work-hours {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.work-hours h3 {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    color: #00d9ff;
+    display: flex;
+    align-items: center;
+}
+
+.work-hours h3 i {
+    margin-right: 10px;
+}
+
+.work-hours p {
+    margin-bottom: 10px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Форма обратной связи */
+.contact-form-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+#feedback-form {
+    flex: 1;
+    min-width: 300px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #00d9ff;
+}
+
+.form-group label i {
+    margin-right: 8px;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    font-family: 'Exo 2', sans-serif;
+    font-size: 1rem;
+}
+
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #00d9ff;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+}
+
+.checkbox-group input {
+    width: auto;
+    margin-right: 10px;
+}
+
+.checkbox-group label {
+    margin-bottom: 0;
+}
+
+#feedback-form button {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1rem;
+}
+
+.form-result {
+    flex: 1;
+    min-width: 300px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.form-result.hidden {
+    display: none;
+}
+
+/* Интерактивная карта */
+.map-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.transport-options {
+    flex: 1;
+    min-width: 250px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 15px;
+}
+
+.transport-card {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.transport-card:hover, .transport-card.active {
+    border-color: #00d9ff;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 217, 255, 0.2);
+}
+
+.transport-icon {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 10px;
+    background: rgba(0, 217, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: #00d9ff;
+}
+
+.transport-card h4 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    color: #00ff95;
+}
+
+.transport-card p {
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.transport-time {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    color: #00ff95;
+    font-size: 1.1rem;
+}
+
+.map-visualization {
+    flex: 2;
+    min-width: 300px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+    min-height: 300px;
+}
+
+.map-image {
+    width: 100%;
+    height: 250px;
+    background: #172a45;
+    border-radius: 10px;
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.airport-location {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: #00ff95;
+    border-radius: 50%;
+    top: 50%;
+    right: 20%;
+    box-shadow: 0 0 15px #00ff95;
+}
+
+.airport-location::after {
+    content: '✈️';
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.5rem;
+}
+
+.city-center {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background: #ff6464;
+    border-radius: 50%;
+    bottom: 30%;
+    left: 20%;
+    box-shadow: 0 0 10px #ff6464;
+}
+
+.city-center::after {
+    content: '🏙️';
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.5rem;
+}
+
+.subway-station {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background: #00d9ff;
+    border-radius: 50%;
+    top: 40%;
+    left: 30%;
+    box-shadow: 0 0 10px #00d9ff;
+}
+
+.subway-station::after {
+    content: '🚇';
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.2rem;
+}
+
+.train-station {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background: #ffc800;
+    border-radius: 50%;
+    top: 60%;
+    left: 25%;
+    box-shadow: 0 0 10px #ffc800;
+}
+
+.train-station::after {
+    content: '🚂';
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.2rem;
+}
+
+.route {
+    position: absolute;
+    height: 4px;
+    border-radius: 2px;
+}
+
+.route-train {
+    background: #00d9ff;
+    width: 40%;
+    top: 50%;
+    left: 20%;
+    transform: rotate(15deg);
+    box-shadow: 0 0 5px #00d9ff;
+}
+
+.route-bus {
+    background: #00ff95;
+    width: 45%;
+    top: 60%;
+    left: 25%;
+    transform: rotate(5deg);
+    box-shadow: 0 0 5px #00ff95;
+}
+
+.route-car {
+    background: #ff6464;
+    width: 50%;
+    top: 40%;
+    left: 20%;
+    transform: rotate(10deg);
+    box-shadow: 0 0 5px #ff6464;
+}
+
+.map-legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.legend-color {
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+}
+
+.legend-item span {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.9rem;
+}
+
+/* Часто задаваемые вопросы */
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.faq-item {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.faq-question:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.faq-question h3 {
+    font-size: 1.2rem;
+    color: #00d9ff;
+    margin-right: 15px;
+}
+
+.faq-toggle {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #00ff95;
+    transition: transform 0.3s ease;
+    flex-shrink: 0;
+}
+
+.faq-item.active .faq-toggle {
+    transform: rotate(45deg);
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    padding: 0 20px;
+}
+
+.faq-item.active .faq-answer {
+    max-height: 300px;
+    padding: 0 20px 20px;
+}
+
+.faq-answer p {
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.5;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .info-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .transport-options {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .map-container {
+        flex-direction: column;
+    }
+}

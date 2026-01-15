@@ -1,0 +1,451 @@
+/* Стили для страницы услуг */
+.main-content {
+    padding-top: 40px;
+}
+
+.services-header {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 40px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+}
+
+.page-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    color: #00ff95;
+}
+
+.page-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.services-search {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+}
+
+.services-search input {
+    flex: 1;
+    padding: 15px 20px;
+    border-radius: 50px 0 0 50px;
+    border: none;
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    font-family: 'Exo 2', sans-serif;
+    font-size: 1rem;
+}
+
+.services-search input:focus {
+    outline: none;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.services-search input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.services-search button {
+    border-radius: 0 50px 50px 0;
+    padding: 0 30px;
+}
+
+/* Основные услуги */
+.main-services, .extra-services, .interactive-assistant {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 40px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.main-services h2, .extra-services h2, .interactive-assistant h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: #00ff95;
+}
+
+.main-services h2 i, .extra-services h2 i, .interactive-assistant h2 i {
+    margin-right: 10px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.service-card {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    border-color: #00d9ff;
+    box-shadow: 0 10px 20px rgba(0, 217, 255, 0.2);
+}
+
+.service-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    background: linear-gradient(to right, #00d9ff, #00ff95);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.2rem;
+    color: #0a2463;
+}
+
+.service-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #00d9ff;
+}
+
+.service-card p {
+    margin-bottom: 20px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.service-price {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #00ff95;
+    margin-bottom: 20px;
+}
+
+.btn-service {
+    width: 100%;
+    padding: 12px;
+    background: rgba(0, 217, 255, 0.2);
+    border: 1px solid rgba(0, 217, 255, 0.5);
+    color: #00d9ff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Exo 2', sans-serif;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-service:hover {
+    background: rgba(0, 217, 255, 0.4);
+}
+
+/* Аккордеон дополнительных услуг */
+.accordion-item {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.accordion-header:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.accordion-header h3 {
+    font-size: 1.3rem;
+    color: #00d9ff;
+    display: flex;
+    align-items: center;
+}
+
+.accordion-header h3 i {
+    margin-right: 10px;
+    font-size: 1.2rem;
+}
+
+.accordion-toggle {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #00ff95;
+    transition: transform 0.3s ease;
+}
+
+.accordion-item.active .accordion-toggle {
+    transform: rotate(45deg);
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    padding: 0 20px;
+}
+
+.accordion-item.active .accordion-content {
+    max-height: 500px;
+    padding: 0 20px 20px;
+}
+
+.accordion-details {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.accordion-details p {
+    margin-bottom: 10px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.accordion-details strong {
+    color: #00d9ff;
+}
+
+.accordion-details button {
+    margin-top: 10px;
+}
+
+/* Виртуальный помощник */
+.assistant-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.assistant-avatar {
+    flex: 0 0 150px;
+    text-align: center;
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 15px;
+    background: linear-gradient(to right, #00d9ff, #00ff95);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+    color: #0a2463;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(0, 217, 255, 0.7); }
+    70% { box-shadow: 0 0 0 15px rgba(0, 217, 255, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(0, 217, 255, 0); }
+}
+
+.assistant-name {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.5rem;
+    color: #00ff95;
+    font-weight: 700;
+}
+
+.assistant-chat {
+    flex: 1;
+    min-width: 300px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.chat-messages {
+    height: 200px;
+    overflow-y: auto;
+    margin-bottom: 20px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+}
+
+.message {
+    margin-bottom: 15px;
+    display: flex;
+}
+
+.message.bot {
+    justify-content: flex-start;
+}
+
+.message.user {
+    justify-content: flex-end;
+}
+
+.message-content {
+    max-width: 80%;
+    padding: 12px 18px;
+    border-radius: 20px;
+    line-height: 1.4;
+}
+
+.message.bot .message-content {
+    background: rgba(0, 217, 255, 0.2);
+    border: 1px solid rgba(0, 217, 255, 0.4);
+    color: #fff;
+    border-radius: 20px 20px 20px 5px;
+}
+
+.message.user .message-content {
+    background: rgba(0, 255, 149, 0.2);
+    border: 1px solid rgba(0, 255, 149, 0.4);
+    color: #fff;
+    border-radius: 20px 20px 5px 20px;
+}
+
+.quick-questions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.quick-btn {
+    padding: 10px 15px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Exo 2', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.quick-btn:hover {
+    background: rgba(0, 217, 255, 0.3);
+    border-color: #00d9ff;
+}
+
+.chat-input {
+    display: flex;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 15px 20px;
+    border-radius: 50px 0 0 50px;
+    border: none;
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    font-family: 'Exo 2', sans-serif;
+    font-size: 1rem;
+}
+
+.chat-input input:focus {
+    outline: none;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.chat-input button {
+    border-radius: 0 50px 50px 0;
+    padding: 0 30px;
+}
+
+/* Модальное окно */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    background: linear-gradient(135deg, #0a2463, #3e92cc);
+    width: 90%;
+    max-width: 600px;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 2px solid #00d9ff;
+    box-shadow: 0 0 30px rgba(0, 217, 255, 0.5);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    background: rgba(0, 0, 0, 0.3);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.modal-header h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    color: #00ff95;
+}
+
+.modal-close {
+    font-size: 2rem;
+    color: #ff6464;
+    cursor: pointer;
+    line-height: 1;
+    transition: all 0.3s ease;
+}
+
+.modal-close:hover {
+    transform: scale(1.2);
+}
+
+.modal-body {
+    padding: 25px;
+}
+
+.modal-footer {
+    padding: 20px 25px;
+    background: rgba(0, 0, 0, 0.3);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .assistant-container {
+        flex-direction: column;
+    }
+    
+    .assistant-avatar {
+        flex: 0 0 auto;
+    }
+    
+    .modal-content {
+        width: 95%;
+    }
+}

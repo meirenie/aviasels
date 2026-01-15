@@ -1,0 +1,276 @@
+/* Главная страница */
+.main-content {
+    padding-top: 40px;
+}
+
+.hero-section {
+    text-align: center;
+    padding: 60px 0 80px;
+}
+
+.main-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 900;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.highlight {
+    background: linear-gradient(to right, #00d9ff, #00ff95);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.feature-card {
+    flex: 1;
+    min-width: 250px;
+    max-width: 300px;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.feature-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    background: linear-gradient(to right, #00d9ff, #00ff95);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    color: #0a2463;
+}
+
+.feature-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #00d9ff;
+}
+
+/* Интерактивная панель */
+.interactive-panel {
+    margin: 60px 0;
+}
+
+.interactive-panel h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #00ff95;
+}
+
+.panel-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.info-block {
+    flex: 1;
+    min-width: 250px;
+}
+
+.info-block h3 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    color: #00d9ff;
+}
+
+.info-block h3 i {
+    margin-right: 10px;
+}
+
+.weather-info {
+    display: flex;
+    align-items: center;
+}
+
+.weather-icon {
+    font-size: 3rem;
+    margin-right: 20px;
+}
+
+.temp {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #00ff95;
+}
+
+.condition {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.wait-time p {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.time {
+    font-weight: 700;
+    color: #00ff95;
+    float: right;
+}
+
+.next-flight {
+    text-align: center;
+}
+
+.flight-code {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #00d9ff;
+    margin-bottom: 10px;
+}
+
+.destination {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.departure-time {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Карта аэропорта */
+.map-section {
+    margin: 80px 0;
+}
+
+.map-section h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #00ff95;
+}
+
+.airport-map {
+    height: 400px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    position: relative;
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+.terminal {
+    position: absolute;
+    width: 150px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.terminal.active {
+    background: rgba(0, 217, 255, 0.3);
+    border-color: #00d9ff;
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.5);
+}
+
+.terminal-a {
+    top: 50px;
+    left: 100px;
+}
+
+.terminal-b {
+    top: 150px;
+    right: 150px;
+}
+
+.terminal-c {
+    bottom: 100px;
+    left: 200px;
+}
+
+.terminal h4 {
+    font-size: 1.3rem;
+    color: #00ff95;
+    margin-bottom: 5px;
+}
+
+.terminal p {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.runway {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.runway-1 {
+    width: 300px;
+    height: 30px;
+    top: 200px;
+    left: 50px;
+    transform: rotate(20deg);
+}
+
+.runway-2 {
+    width: 250px;
+    height: 30px;
+    bottom: 150px;
+    right: 100px;
+    transform: rotate(-10deg);
+}
+
+.control-tower {
+    position: absolute;
+    width: 60px;
+    height: 100px;
+    background: rgba(255, 255, 255, 0.2);
+    top: 50px;
+    right: 50px;
+    border-radius: 10px 10px 0 0;
+}
+
+.control-tower::after {
+    content: '';
+    position: absolute;
+    width: 80px;
+    height: 20px;
+    background: rgba(255, 255, 255, 0.3);
+    bottom: -20px;
+    left: -10px;
+    border-radius: 5px;
+}
+
+.terminal-info {
+    background: rgba(0, 217, 255, 0.1);
+    border-radius: 15px;
+    padding: 25px;
+    border: 1px solid rgba(0, 217, 255, 0.3);
+}
+
+.terminal-info h3 {
+    color: #00d9ff;
+    margin-bottom: 15px;
+}
+
+.terminal-info p {
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.9);
+}

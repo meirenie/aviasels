@@ -1,0 +1,459 @@
+/* Стили для страницы рейсов */
+.main-content {
+    padding-top: 40px;
+}
+
+.flights-header {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 40px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.page-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    color: #00ff95;
+}
+
+.page-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.flight-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.filter-group label {
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #00d9ff;
+}
+
+.filter-group label i {
+    margin-right: 8px;
+}
+
+.filter-group select {
+    padding: 10px 15px;
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    font-family: 'Exo 2', sans-serif;
+    font-size: 1rem;
+    min-width: 180px;
+}
+
+.filter-group select:focus {
+    outline: none;
+    border-color: #00d9ff;
+}
+
+/* Таблица рейсов */
+.flights-table-container {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 40px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.table-header h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    color: #00ff95;
+}
+
+.table-header h2 i {
+    margin-right: 10px;
+}
+
+.last-updated {
+    display: flex;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+#update-time {
+    font-family: 'Orbitron', sans-serif;
+    color: #00ff95;
+    margin: 0 15px 0 10px;
+}
+
+#refresh-flights {
+    background: rgba(0, 217, 255, 0.2);
+    border: none;
+    color: #00d9ff;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+#refresh-flights:hover {
+    background: rgba(0, 217, 255, 0.4);
+    transform: rotate(180deg);
+}
+
+.flights-table {
+    overflow-x: auto;
+}
+
+.flights-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.flights-table th {
+    text-align: left;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.3);
+    color: #00d9ff;
+    font-weight: 600;
+    border-bottom: 2px solid rgba(0, 217, 255, 0.3);
+}
+
+.flights-table td {
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.flights-table tbody tr {
+    transition: all 0.3s ease;
+}
+
+.flights-table tbody tr:hover {
+    background: rgba(0, 217, 255, 0.1);
+}
+
+.flight-code {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    color: #00ff95;
+}
+
+.flight-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.status-ontime {
+    background: rgba(0, 255, 149, 0.2);
+    color: #00ff95;
+}
+
+.status-delayed {
+    background: rgba(255, 100, 100, 0.2);
+    color: #ff6464;
+}
+
+.status-boarding {
+    background: rgba(255, 200, 0, 0.2);
+    color: #ffc800;
+}
+
+.flight-gate {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    color: #00d9ff;
+}
+
+.flight-actions button {
+    background: rgba(0, 217, 255, 0.2);
+    border: 1px solid rgba(0, 217, 255, 0.5);
+    color: #00d9ff;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Exo 2', sans-serif;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.flight-actions button:hover {
+    background: rgba(0, 217, 255, 0.4);
+    transform: translateY(-3px);
+}
+
+.flight-actions button i {
+    margin-right: 5px;
+}
+
+/* Интерактивная панель */
+.interactive-flight-panel {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 40px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.interactive-flight-panel h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: #00ff95;
+}
+
+.interactive-flight-panel h2 i {
+    margin-right: 10px;
+}
+
+.panel-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.flight-simulator, .flight-tracker {
+    flex: 1;
+    min-width: 300px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.flight-simulator h3, .flight-tracker h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #00d9ff;
+}
+
+.simulator-display {
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(0, 217, 255, 0.3);
+}
+
+.flight-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sim-flight-code {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #00ff95;
+}
+
+.sim-destination {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.flight-data {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.data-item {
+    flex: 1;
+    min-width: 120px;
+}
+
+.data-label {
+    display: block;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 5px;
+}
+
+.data-value {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.3rem;
+    color: #00ff95;
+    font-weight: 700;
+}
+
+.simulator-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.sim-btn {
+    flex: 1;
+    min-width: 120px;
+    padding: 12px 15px;
+    background: rgba(0, 217, 255, 0.2);
+    border: 1px solid rgba(0, 217, 255, 0.5);
+    color: #00d9ff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Exo 2', sans-serif;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sim-btn i {
+    margin-right: 8px;
+}
+
+.sim-btn:hover {
+    background: rgba(0, 217, 255, 0.4);
+    transform: translateY(-3px);
+}
+
+#takeoff:hover {
+    background: rgba(0, 255, 149, 0.3);
+    border-color: #00ff95;
+}
+
+#land:hover {
+    background: rgba(255, 100, 100, 0.3);
+    border-color: #ff6464;
+}
+
+#turbulence:hover {
+    background: rgba(255, 200, 0, 0.3);
+    border-color: #ffc800;
+}
+
+/* Трекинг рейсов */
+.tracker-map {
+    margin-top: 20px;
+}
+
+.map-container {
+    position: relative;
+    height: 200px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    border: 1px solid rgba(0, 217, 255, 0.3);
+}
+
+.world-map {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400"><rect width="800" height="400" fill="%23172a45"/><path d="M100,150 C150,100 250,120 300,100 C350,80 400,120 450,130 C500,140 550,110 600,120 C650,130 700,160 750,180" stroke="%2300d9ff" stroke-width="2" fill="none"/><path d="M200,250 C250,220 300,240 350,230 C400,220 450,250 500,260 C550,270 600,240 650,250" stroke="%2300d9ff" stroke-width="2" fill="none"/></svg>');
+    background-size: cover;
+}
+
+.city {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.city:hover {
+    transform: scale(1.3);
+}
+
+.city:hover::after {
+    content: attr(data-city);
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+.plane-marker {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><path fill="%2300ff95" d="M253.3 224H352V153.3C352 130.7 370.7 112 393.3 112c14.8 0 28.7 7.3 36.9 19.5l122.6 178.5H624c8.8 0 16 7.2 16 16v32c0 8.8-7.2 16-16 16H552c-8.8 0-16-7.2-16-16V384H384v64h48c8.8 0 16 7.2 16 16v32c0 8.8-7.2 16-16 16H336c-8.8 0-16-7.2-16-16V480c0-8.8 7.2-16 16-16h48V384H104v64h48c8.8 0 16 7.2 16 16v32c0 8.8-7.2 16-16 16H16c-8.8 0-16-7.2-16-16V480c0-8.8 7.2-16 16-16h48V384H16c-8.8 0-16-7.2-16-16V336c0-8.8 7.2-16 16-16H72.2l122.6-178.5C203 129.3 216.9 122 231.7 122c22.6 0 41.3 18.7 41.3 41.3V224z"/></svg>') no-repeat center;
+    background-size: contain;
+    transition: all 2s linear;
+    top: 30%;
+    left: 45%;
+}
+
+.tracker-info {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.tracker-info p {
+    margin-bottom: 10px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.tracker-info strong {
+    color: #00ff95;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .flight-filters {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .table-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .last-updated {
+        margin-top: 15px;
+    }
+    
+    .flights-table {
+        font-size: 0.9rem;
+    }
+    
+    .flights-table th, .flights-table td {
+        padding: 10px 8px;
+    }
+}

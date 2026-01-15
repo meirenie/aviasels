@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyDream Airport - Главная</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Анимированный фон -->
+        <div class="background-animation">
+            <div class="cloud cloud1"></div>
+            <div class="cloud cloud2"></div>
+            <div class="cloud cloud3"></div>
+            <div class="plane-flying"></div>
+        </div>
+        
+        <!-- Навигация -->
+        <nav class="main-nav">
+            <div class="nav-logo">
+                <i class="fas fa-plane-departure"></i>
+                <span class="logo-text">SkyDream</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="active"><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="flights.html"><i class="fas fa-plane"></i> Рейсы</a></li>
+                <li><a href="services.html"><i class="fas fa-concierge-bell"></i> Услуги</a></li>
+                <li><a href="contact.html"><i class="fas fa-phone-alt"></i> Контакты</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+        
+        <!-- Главный контент -->
+        <main class="main-content">
+            <div class="hero-section">
+                <h1 class="main-title">Добро пожаловать в <span class="highlight">SkyDream</span></h1>
+                <p class="subtitle">Аэропорт будущего уже сегодня</p>
+                
+                <div class="cta-buttons">
+                    <a href="flights.html" class="btn btn-primary">Найти рейс</a>
+                    <a href="services.html" class="btn btn-secondary">Наши услуги</a>
+                </div>
+                
+                <div class="features">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3>Быстрая регистрация</h3>
+                        <p>Самостоятельная регистрация за 60 секунд</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-wifi"></i>
+                        </div>
+                        <h3>Бесплатный Wi-Fi</h3>
+                        <p>Высокоскоростной интернет по всему аэропорту</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>Роботы-помощники</h3>
+                        <p>Навигация и помощь в любое время</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Интерактивная панель -->
+            <div class="interactive-panel">
+                <h2>Интерактивная информация</h2>
+                <div class="panel-content">
+                    <div class="info-block">
+                        <h3><i class="fas fa-temperature-high"></i> Погода сейчас</h3>
+                        <div class="weather-info">
+                            <div class="weather-icon" id="weather-icon">☀️</div>
+                            <div class="weather-details">
+                                <p class="temp">+24°C</p>
+                                <p class="condition">Солнечно</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-block">
+                        <h3><i class="fas fa-clock"></i> Время ожидания</h3>
+                        <div class="wait-time">
+                            <p>Паспортный контроль: <span class="time">5-10 мин</span></p>
+                            <p>Безопасность: <span class="time">3-7 мин</span></p>
+                            <p>Регистрация: <span class="time">2-5 мин</span></p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-block">
+                        <h3><i class="fas fa-plane-departure"></i> Ближайший вылет</h3>
+                        <div class="next-flight">
+                            <p class="flight-code">SD 4512</p>
+                            <p class="destination">Нью-Йорк (JFK)</p>
+                            <p class="departure-time">14:30 • Через 2 часа</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Интерактивная карта -->
+            <div class="map-section">
+                <h2>Интерактивная карта аэропорта</h2>
+                <div class="airport-map">
+                    <div class="terminal terminal-a active" data-terminal="A">
+                        <h4>Терминал A</h4>
+                        <p>Международные рейсы</p>
+                    </div>
+                    <div class="terminal terminal-b" data-terminal="B">
+                        <h4>Терминал B</h4>
+                        <p>Внутренние рейсы</p>
+                    </div>
+                    <div class="terminal terminal-c" data-terminal="C">
+                        <h4>Терминал C</h4>
+                        <p>Бизнес-авиация</p>
+                    </div>
+                    <div class="runway runway-1"></div>
+                    <div class="runway runway-2"></div>
+                    <div class="control-tower"></div>
+                </div>
+                <div class="terminal-info" id="terminal-info">
+                    <h3>Терминал A: Международные рейсы</h3>
+                    <p>В этом терминале работают рейсы в Европу, Азию и Америку. На верхнем этаже находятся магазины Duty Free и рестораны.</p>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Футер -->
+        <footer class="main-footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-plane-departure"></i> SkyDream Airport</h4>
+                    <p>Самый технологичный аэропорт в стране. Мы делаем ваши путешествия удобными и незабываемыми.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@skydream.ru</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Социальные сети</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 SkyDream Airport. Все права защищены.</p>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Скрипты -->
+    <script src="script.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
